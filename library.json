@@ -1,0 +1,39 @@
+{
+    "name": "KSJ_UI",
+    "version": "0.1.0",
+    "description": "Hardware-independent UI state, navigation, and rendering components for Arduino-compatible embedded projects.",
+    "keywords": [
+        "ui",
+        "menu",
+        "navigation",
+        "embedded",
+        "arduino",
+        "esp32"
+    ],
+    "repository": {
+        "type": "git",
+        "url": "https://github.com/KSJain/KSJ_UI.git"
+    },
+    "authors": [
+        {
+            "name": "Kartikeya Jain",
+            "maintainer": true
+        }
+    ],
+    "license": "MIT",
+    "frameworks": "arduino",
+    "platforms": [
+        "espressif32",
+        "espressif8266"
+    ],
+    "dependencies": {
+        "KSJ_Display": "https://github.com/KSJain/KSJ_Display.git#v0.1.1"
+    },
+    "headers": [
+        "NavigationEvent.h",
+        "MenuItem.h",
+        "MenuModel.h",
+        "MenuController.h",
+        "MenuRenderer.h"
+    ]
+}
